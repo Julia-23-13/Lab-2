@@ -1,0 +1,144 @@
+.navigate {
+    padding: 50px 0;
+    background: #FFEFE6;
+}
+
+.navigate_container {
+    max-width: 1596px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+
+.navigate_header {
+    text-align: center;
+    max-width: 996px;
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 19px;
+}
+
+.navigate_tag {
+    display: inline-flex;
+    background: #FFFFFF;
+    border: 2px solid #000;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 500;
+    font-size: 30px;
+    color: #333;
+}
+
+.navigate_title {
+    font-size: 58px;
+    font-weight: 700;
+    color: #1A1A1A;
+    line-height: 130%;
+}
+
+.navigate_text {
+    max-width: 996px;
+    font-size: 30px;
+    font-weight: 500;
+    color: #333;
+    line-height: 150%;
+    text-align: center;
+}
+
+.navigate_cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    justify-content: center;
+}
+
+.navigate_card {
+    width: 773px;
+
+    background: #fff;
+    border: 2px solid #262626;
+    box-shadow: 6px 6px 0px 2px #1E1E1E;
+    border-radius: 12px;
+
+    padding: 80px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 80px;
+}
+
+.navigate_card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    text-align: center;
+}
+
+.navigate_card-title {
+    font-size: 48px;
+    font-weight: 700;
+    color: #1A1A1A;
+    line-height: 130%;
+    text-align: center;
+}
+.navigate_card_head {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+}
+
+.navigate_card_head h3 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #1A1A1A;
+    text-align: center;
+}
+
+.navigate_card_text {
+    font-size: 30px;
+    font-weight: 500;
+    color: #4C4C4D;
+    text-align: center;
+}
+
+.navigate_btn {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    padding: 18px 0;
+
+    background: #FFDECC;
+    border: 2px solid #262626;
+    box-shadow: 4px 4px 0px 2px #1E1E1E;
+    border-radius: 10px;
+
+    font-size: 30px;
+    font-weight: 500;
+    color: #333;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.navigate_btn:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 7px 7px 0px 2px #1E1E1E;
+}
+
+.navigate_btn img {
+    width: 30px;
+    height: 30px;
+}
